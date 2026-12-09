@@ -7,7 +7,7 @@ Engineering undergrad exploring the edges of tech—from building a hand-trackin
 <p align="left">
 <a href="mailto:pariharnakshtra21@gmail.com" target="blank"><img align="center" src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="pariharnakshtra21@gmail.com" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/nakshtra-pal-parihar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nakshtra-pal-parihar" height="30" width="40" /></a>
-<a href="https://instagram.com/nik.siuuu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nik.siuuu" height="30" width="40" /></a>
+<a href="https://instagram.com/naksh_.213" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nik.siuuu" height="30" width="40" /></a>
 </p>
 
 
